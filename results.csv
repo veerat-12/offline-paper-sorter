@@ -1,0 +1,111 @@
+filename,is_paper,title,topic,confidence
+doc_001.pdf,True,Neighbors Share Challengers: Group Screening and Rent-or-Buy Anchors for Relayed Sparse Attention Routing,natural_language_processing,0.98
+doc_002.pdf,True,Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning,computer_vision,0.99
+doc_003.pdf,True,When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation,computer_vision,0.99
+doc_004.pdf,True,Massively Parallel Simulation of Peptide Interactions,molecular_biology,0.98
+doc_005.pdf,False,ELECTRONIC BOARDING PASS & ITINERARY CONFIRMATION,not_a_paper,0.99
+doc_006.pdf,True,SELFPro: Single Image to Editable Element-Level Facade Programs,computer_vision,0.99
+doc_007.pdf,True,Design of new chemical entities targeting both native and H275Y mutant influenza A virus by deep reinforcement learning,molecular_biology,0.98
+doc_008.pdf,True,Beyond the Diagram: Probing VLMs on Bangla Geometry,computer_vision,0.99
+doc_009.pdf,True,“He deserved that.”,computer_vision,0.99
+doc_010.pdf,True,Supply-side delivery risk changes the value of electric vehicle demand flexibility and vehicle-to-grid technology in Europe,economics,0.98
+doc_011.pdf,True,Classical Verification of Quantum Computation without Structure,quantum_physics,0.98
+doc_012.pdf,True,Belief Probes Can Read Outdated Photographs Too: A False-Photograph Control for Story-Level Belief Decoding in LLMs,computer_vision,0.99
+doc_013.pdf,True,Dividing the Rents ‗,economics,0.98
+doc_014.pdf,True,Unpacking Persistent Liquidity Traps *,economics,0.98
+doc_015.pdf,True,CRITERION-LEVEL LLM JUDGING IMPROVES HUMAN ALIGNMENT IN ENTERPRISE EVALUATION,natural_language_processing,0.99
+doc_016.pdf,True,Free-Energy-Inspired Tokenization of Antibody–Antigen Complexes,molecular_biology,0.96
+doc_017.pdf,True,Randomized Spot Checks Certify Sparse Attention on Any Prompt Stream,natural_language_processing,0.98
+doc_018.pdf,True,A marginal bound on entanglement cost and classical capacity,quantum_physics,0.98
+doc_019.pdf,True,Boltzmann Is All You Need,computer_vision,0.99
+doc_020.pdf,True,DLAMP: Dual-Length Transformer-VAE and Latent Diffusion for Multi-Objective Antimicrobial Peptide Design,molecular_biology,0.96
+doc_021.pdf,True,Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions,molecular_biology,0.96
+doc_022.pdf,True,Retrieval-Augmented Activation Steering for Fine-Grained Molecule Editing,natural_language_processing,0.98
+doc_023.pdf,True,Tight Analytical Bounds for Decoy-State Quantum Key Distribution,quantum_physics,0.98
+doc_024.pdf,True,Bounding the maximal Schmidt Number of PPT entangled states,quantum_physics,0.98
+doc_025.pdf,True,"ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models",natural_language_processing,0.99
+doc_026.pdf,True,Overcoming Thermal Noise with Quantum Imaging with Undetected Photons,computer_vision,0.98
+doc_027.pdf,True,Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes,economics,0.98
+doc_028.pdf,True,IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing,computer_vision,0.99
+doc_029.pdf,True,Don’t Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium ∗,economics,0.98
+doc_030.pdf,True,Higher betting with physical dice: Evidence from a one-shot lottery,economics,0.98
+doc_031.pdf,True,Towards Lexical-Diversity-Centric Language Resources,natural_language_processing,0.98
+doc_032.pdf,True,A Social Choice Analysis of Alaska’s 2026 Ranked-Choice Elections,economics,0.98
+doc_033.pdf,True,NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models,computer_vision,0.99
+doc_034.pdf,True,"More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",natural_language_processing,0.98
+doc_035.pdf,True,Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory,natural_language_processing,0.98
+doc_036.pdf,False,ROASTED GARLIC & SUN-DRIED TOMATO TUSCAN PASTA RECIPE,not_a_paper,0.99
+doc_037.pdf,True,A Structural Depth Ordering of Human and AI Lexicons via Ontological Differentiation: A New Semantics-Based Analytical Framework,computer_vision,0.99
+doc_038.pdf,True,TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization,computer_vision,0.99
+doc_039.pdf,True,Shoal: Hundreds of docked ligands per second on a single GPU,molecular_biology,0.98
+doc_040.pdf,False,Q4 CUSTOMER ONBOARDING REDESIGN - EXECUTIVE SLIDE DECK,not_a_paper,0.99
+doc_041.pdf,True,F ACET : Query-Anchored Tangent Summaries of Skipped Chunks for Long-Context Attention,natural_language_processing,0.99
+doc_042.pdf,False,OAKRIDGE NEIGHBORHOOD ASSOCIATION - MONTHLY COMMUNITY NEWSLE,not_a_paper,0.99
+doc_043.pdf,True,Bridging Scoring and Generation: Trajectory-Balance Learning for Antibody Affinity Maturation,molecular_biology,0.96
+doc_044.pdf,True,Local path spectral learning for protein-ligand binding affinity prediction,molecular_biology,0.96
+doc_045.pdf,True,Blackbody photons resolve the orientation of a cubic quantum rotor,quantum_physics,0.98
+doc_046.pdf,True,Connectivity-Aware Synthesis for Low-Depth Generation of All Two-Body Parities,quantum_physics,0.98
+doc_047.pdf,True,Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes,natural_language_processing,0.99
+doc_048.pdf,True,Supply losses and fuel costs move different margins of Nordic zonal price gaps,economics,0.98
+doc_049.pdf,True,Transaction Fragmentation and Pricing-Regime Choice in Cocoa Procurement: A Theoretical Analysis of Processing-Time Constraints,economics,0.98
+doc_050.pdf,True,"Useful, Ubiquitous, Uneven: Findings from Google’s AI & Economy ATLAS 2.0 ∗",economics,0.98
+doc_051.pdf,True,RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders,molecular_biology,0.98
+doc_052.pdf,True,MapSplat: Feed-Forward Geometry Beyond Visible Surfaces,computer_vision,0.99
+doc_053.pdf,True,HistCaliper: A Scholar-Calibrated LLM Framework for Quantitative Historical Analysis via Idea Graph Induction,natural_language_processing,0.98
+doc_054.pdf,True,Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links,computer_vision,0.99
+doc_055.pdf,True,"Disruptive by Whose Capability? What the Label Credits When a Firm Builds on Another Company's AI Model Kwan Soo Shin ComplexSystems Research, Asan, Republic of Korea ORCID: 0009-0001-5799-7556 Contact: sshin@csresearch.kr Abstract A user found Curso",economics,0.98
+doc_056.pdf,True,"CSVR: Code as a World Simulator, Video Models as Real-Time Renderers",computer_vision,0.99
+doc_057.pdf,True,Scientific Disruptiveness Does Not Decline with Career Age,economics,0.98
+doc_058.pdf,True,ON THE CAPACITIES OF ORTHOGONALLY COVARIANT QUANTUM CHANNELS,quantum_physics,0.98
+doc_059.pdf,True,A Versatile Peroxiredoxin Backbone for Protein Scaffolding,molecular_biology,0.98
+doc_060.pdf,True,E NGRAM : A SSOCIATIVE R ECALL FOR P ROLONGED T EST -T IME A DAPTATION,computer_vision,0.99
+doc_061.pdf,True,"Molly.jl: flexible, fast and differentiable molecular simulation",molecular_biology,0.98
+doc_062.pdf,True,BanDiT,computer_vision,0.99
+doc_063.pdf,True,How does food system diversification influence the impacts of crop yield shocks? A global Computable General Equilibrium analysis 1,economics,0.98
+doc_064.pdf,True,LQ-Molecule : Modeling all-atom biomolecular dynamics,molecular_biology,0.96
+doc_065.pdf,True,RiboLoop: A parameter-efficient and interpretable RNA foundation Model,molecular_biology,0.98
+doc_066.pdf,True,Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation,computer_vision,0.99
+doc_067.pdf,True,Training on sampled conformations brings learned Poisson–Boltzmann solvation to molecular dynamics,molecular_biology,0.98
+doc_068.pdf,True,"Symmetric Quantum Speedups Come in Even Powers, and One Quantum Query Has a Sharp Classical Cost",quantum_physics,0.98
+doc_069.pdf,False,COMMERCIAL TAX INVOICE #INV-2026-0842,not_a_paper,0.99
+doc_070.pdf,True,Scaling Laws for Speech-Only Language Models,natural_language_processing,0.99
+doc_071.pdf,True,The Power of PPT in Quantum de Finetti Theorems,quantum_physics,0.98
+doc_072.pdf,True,ReSight: Agentic Tracking for Referring Video Object Segmentation,computer_vision,0.99
+doc_073.pdf,True,Toward eﬃcient control of solid-state ensemble quantum memories using waveguide geometry,quantum_physics,0.98
+doc_074.pdf,True,The Mechanical Signature of Energetic Frustration in Proteins,molecular_biology,0.98
+doc_075.pdf,True,Replica entanglement equals entanglement cost,quantum_physics,0.98
+doc_076.pdf,True,Scheduling long-haul battery-electric trucks: conditions for efficient operation,economics,0.98
+doc_077.pdf,True,A foundation model of visual brain activity across modalities and species,computer_vision,0.99
+doc_078.pdf,False,INTERNAL OFFICE MEMORANDUM,not_a_paper,0.99
+doc_079.pdf,True,Single-letter quantum capacity and the limits of local analysis,computer_vision,0.99
+doc_080.pdf,True,Vibrational Probe-Enabled Metabolic Imaging with MIP,molecular_biology,0.96
+doc_081.pdf,False,HIST 204: MODERN EUROPEAN URBAN HISTORY - FALL COURSE SYLLABUS,not_a_paper,0.99
+doc_082.pdf,True,Unraveling a Molecular Chameleon Effect in GLUT1/GLUT5 Transport of Sugar-Functionalized Boron Clusters: A Trojan Horse Strategy for BNCT Delivery,molecular_biology,0.97
+doc_083.pdf,True,Two-way assisted quantum and secret-key capacities from bipartite state distillation,quantum_physics,0.98
+doc_084.pdf,True,Second-order duality of entanglement-assisted quantum channel coding and simulation,quantum_physics,0.98
+doc_085.pdf,True,Scheduling of driver activities for long-distance electric truck operations under uncertainty,economics,0.98
+doc_086.pdf,True,CEDA: Cross-Exit Disentanglement and Prototype Anchoring for Unsupervised Cross-Domain Euphemism Detection,computer_vision,0.99
+doc_087.pdf,True,Classical simulation of quantum scrambling experiments,quantum_physics,0.98
+doc_088.pdf,True,Samanvaya: A Common Grammatical Tagset for Indian Languages,natural_language_processing,0.99
+doc_089.pdf,True,Reverse-Verify-then-Forward: Building Optimal Synthetic Data for Training Small Language Models on Incremental Clinical Note Generation,natural_language_processing,0.98
+doc_090.pdf,True,Revealed Preferences of Language-Model Bidders ∗,economics,0.98
+doc_091.pdf,True,Workplace Injury Risk and the Gender Wage Gap,economics,0.98
+doc_092.pdf,True,Exact quantum capacities of low-noise bosonic Gaussian channels,quantum_physics,0.98
+doc_093.pdf,False,EMPLOYEE TRAVEL & EXPENSE REIMBURSEMENT CLAIM FORM,not_a_paper,0.99
+doc_094.pdf,True,MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation,computer_vision,0.99
+doc_095.pdf,True,Benchmarking large language models for antibody binding prediction with BaGround,molecular_biology,0.98
+doc_096.pdf,True,When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators,natural_language_processing,0.99
+doc_097.pdf,True,Understanding and Computing Spatial Frequency Masks in SASNet,computer_vision,0.99
+doc_098.pdf,True,Less Is More: Modern General Agent Paradigm,natural_language_processing,0.98
+doc_099.pdf,False,MARCUS VANCE - SENIOR FULL-STACK SOFTWARE ENGINEER,not_a_paper,0.99
+doc_100.pdf,True,Dissipative cat qubits without buffer modes,quantum_physics,0.98
+doc_101.pdf,True,KAAN: Kolmogorov-Arnold Attention Network for Medical Image Segmentation,computer_vision,0.99
+doc_102.pdf,False,BARISTAPRO EM-900 ESPRESSO MACHINE OWNER'S MANUAL,not_a_paper,0.99
+doc_103.pdf,True,Tour the World Using Internet Photos,computer_vision,0.99
+doc_104.pdf,True,The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact,economics,0.98
+doc_105.pdf,True,What Is a New Model Worth? Testing the Valuation of New Goods in the Market for Language-Model Inference,economics,0.98
+doc_106.pdf,True,The Economic Value of Data Capital,economics,0.98
+doc_107.pdf,True,Non-equilibrium quantum thermometry driven by classical stochastic noise and coherence control,quantum_physics,0.98
+doc_108.pdf,True,D ECODING F ACE V ERIFICATION D ECISIONS : A L OCALLY I NTERPRETABLE B OOSTED F EATURES A PPROACH IN V IDEO A RCHIVE D OCUMENTATION,computer_vision,0.99
+doc_109.pdf,True,OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy,computer_vision,0.99
+doc_110.pdf,True,"Engineered Physical Memory in Quantum Neuromorphic Hardware: Photonic Quantum Memristors, Non-Markovian Dynamics and an Environmental Time-Series Benchmark",quantum_physics,0.98

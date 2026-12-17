@@ -1,0 +1,14 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Redundant arXiv download cache (data/raw/ and sorted/ already hold all 110 PDFs)
+data/arxiv_cache/
+
+# OS / editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,13 @@
+{
+  "model": "qwen2.5:0.5b",
+  "hardware": "Tesla T4 GPU (Google Colab, 15360 MiB VRAM, CUDA 13.0)",
+  "ollama_url": "http://127.0.0.1:11434/api/chat",
+  "total_files": 110,
+  "short_circuited_files": 0,
+  "total_runtime_seconds": 106.56,
+  "extraction_seconds": 64.99,
+  "llm_seconds": 38.11,
+  "seconds_per_file": 0.9687,
+  "output_csv": "d:\\STUDY\\PROJECTS AND INTERNSHIPS\\PAPER SORTER\\results.csv",
+  "sorted_dir": "d:\\STUDY\\PROJECTS AND INTERNSHIPS\\PAPER SORTER\\sorted"
+}
