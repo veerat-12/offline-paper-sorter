@@ -1,0 +1,20 @@
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Large PDF datasets & generated outputs
+data/raw/*.pdf
+data/arxiv_cache/
+sorted/
+results*.csv
+run_metrics*.json
+confusion_matrix*.png
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
